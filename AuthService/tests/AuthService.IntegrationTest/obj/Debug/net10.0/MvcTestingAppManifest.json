@@ -1,0 +1,7 @@
+{
+  "AuthService.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\jose.velez\\Desktop\\JOSANVEL\\IS\\PruebaTecnica\\NET\\AuthService\\src\\AuthService.Api",
+  "AuthService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\jose.velez\\Desktop\\JOSANVEL\\IS\\PruebaTecnica\\NET\\AuthService\\src\\AuthService.Application",
+  "AuthService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\jose.velez\\Desktop\\JOSANVEL\\IS\\PruebaTecnica\\NET\\AuthService\\src\\AuthService.Domain",
+  "AuthService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\jose.velez\\Desktop\\JOSANVEL\\IS\\PruebaTecnica\\NET\\AuthService\\src\\AuthService.Infrastructure",
+  "AuthService.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\jose.velez\\Desktop\\JOSANVEL\\IS\\PruebaTecnica\\NET\\AuthService\\src\\AuthService.Shared"
+}

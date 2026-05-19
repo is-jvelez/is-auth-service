@@ -1,0 +1,11 @@
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\bin\Release\net10.0\AuthService.Shared.deps.json
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\bin\Release\net10.0\AuthService.Shared.dll
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\bin\Release\net10.0\AuthService.Shared.pdb
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\AuthService.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\AuthService.Shared.AssemblyInfoInputs.cache
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\AuthService.Shared.AssemblyInfo.cs
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\AuthService.Shared.csproj.CoreCompileInputs.cache
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\AuthService.Shared.dll
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\refint\AuthService.Shared.dll
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\AuthService.Shared.pdb
+C:\Users\jose.velez\Desktop\JOSANVEL\IS\PruebaTecnica\NET\AuthService\src\AuthService.Shared\obj\Release\net10.0\ref\AuthService.Shared.dll
